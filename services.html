@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — CXI Services Inc.</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="navbar scrolled">
+  <div class="container flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2">
+      <span class="w-9 h-9 bg-[var(--red)] flex items-center justify-center" style="border-radius:2px;"><span class="text-white font-bold text-sm" style="font-family:'Space Grotesk'">CX</span></span>
+      <span class="text-white font-semibold text-lg" style="font-family:'Space Grotesk'">CXI Services</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-9">
+      <a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a>
+      <a href="careers.html" class="nav-link">Careers</a><a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="contact.html#booking" class="hidden lg:inline-flex btn btn-primary text-sm !px-5 !py-2.5">Book Consultation</a>
+    <button id="menuBtn" class="lg:hidden text-white"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h20M3 13h20M3 19h20"/></svg></button>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden bg-[var(--black)] mt-4 py-6">
+    <div class="container flex flex-col gap-5">
+      <a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a>
+      <a href="careers.html" class="nav-link">Careers</a><a href="contact.html" class="nav-link">Contact</a>
+    </div>
+  </div>
+</header>
+
+<section class="pt-44 pb-20 bg-[var(--black)] text-white">
+  <div class="container">
+    <p class="eyebrow mb-4" data-aos="fade-up">Our Services</p>
+    <h1 class="display text-4xl lg:text-6xl max-w-3xl" data-aos="fade-up" data-aos-delay="100">Every function you'd staff in-house, delivered as one partnership.</h1>
+  </div>
+</section>
+
+<!-- Service anchors -->
+<section class="py-10 bg-white border-b border-[var(--gray-300)] sticky top-0 z-40 hidden lg:block">
+  <div class="container overflow-x-auto">
+    <div class="flex gap-8 text-sm whitespace-nowrap">
+      <a href="#customer-care" class="footer-link !text-gray-600">Customer Care</a>
+      <a href="#technical-support" class="footer-link !text-gray-600">Technical Support</a>
+      <a href="#back-office" class="footer-link !text-gray-600">Back Office</a>
+      <a href="#email-support" class="footer-link !text-gray-600">Email Support</a>
+      <a href="#chat-support" class="footer-link !text-gray-600">Chat Support</a>
+      <a href="#sales-support" class="footer-link !text-gray-600">Sales Support</a>
+      <a href="#lead-generation" class="footer-link !text-gray-600">Lead Generation</a>
+      <a href="#appointment-setting" class="footer-link !text-gray-600">Appointment Setting</a>
+      <a href="#data-entry" class="footer-link !text-gray-600">Data Entry</a>
+      <a href="#virtual-assistance" class="footer-link !text-gray-600">Virtual Assistance</a>
+    </div>
+  </div>
+</section>
+
+<!-- Repeated service detail block -->
+<!-- 1 -->
+<section id="customer-care" class="py-24 bg-white border-b border-[var(--gray-300)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <div data-aos="fade-right">
+      <p class="eyebrow mb-4">01 — Customer Care</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">Front-line support that protects your brand at every touchpoint.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">Omnichannel agents trained on your product, tone, and escalation paths — covering phone, chat, and email from one unified queue.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> 24/7 multichannel coverage</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Custom QA scorecards per client</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Real-time CSAT reporting</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover" style="border-radius:2px;" data-aos="fade-left" alt="Customer care team">
+  </div>
+</section>
+
+<!-- 2 -->
+<section id="technical-support" class="py-24 bg-[var(--gray-100)] border-b border-[var(--gray-300)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover lg:order-1" style="border-radius:2px;" data-aos="fade-right" alt="Technical support">
+    <div data-aos="fade-left">
+      <p class="eyebrow mb-4">02 — Technical Support</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">Tiered troubleshooting from certified specialists.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">From basic how-tos to L2 escalations, our technical teams reduce time-to-resolution while keeping churn low.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Tier 1–2 ticket handling</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Product certification programs</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Integrated with your helpdesk stack</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section id="back-office" class="py-24 bg-white border-b border-[var(--gray-300)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <div data-aos="fade-right">
+      <p class="eyebrow mb-4">03 — Back Office Support</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">The operational engine running quietly behind your business.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">Document processing, reconciliation, order management, and administrative workflows — handled accurately and on schedule.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Order &amp; document processing</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Reconciliation &amp; reporting</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Workflow automation support</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover" style="border-radius:2px;" data-aos="fade-left" alt="Back office">
+  </div>
+</section>
+
+<!-- 4 -->
+<section id="email-support" class="py-24 bg-[var(--gray-100)] border-b border-[var(--gray-300)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <img src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover lg:order-1" style="border-radius:2px;" data-aos="fade-right" alt="Email support">
+    <div data-aos="fade-left">
+      <p class="eyebrow mb-4">04 — Email Support</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">SLA-bound inbox management, in your brand voice.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">Trained writers manage high-volume inboxes with response-time SLAs and tone guidelines matched to your brand.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Sub-24hr response SLAs</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Template &amp; macro libraries</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Sentiment-based escalation</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section id="chat-support" class="py-24 bg-white border-b border-[var(--gray-300)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <div data-aos="fade-right">
+      <p class="eyebrow mb-4">05 — Chat Support</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">Real-time coverage across web and app.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">Live chat and in-app messaging agents ready to convert visitors and resolve issues in seconds, not hours.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Under-60-second first response</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Multi-session concurrency</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Proactive engagement triggers</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1587560699334-cc4ff634909a?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover" style="border-radius:2px;" data-aos="fade-left" alt="Chat support">
+  </div>
+</section>
+
+<!-- 6 -->
+<section id="sales-support" class="py-24 bg-[var(--gray-100)] border-b border-[var(--gray-300)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover lg:order-1" style="border-radius:2px;" data-aos="fade-right" alt="Sales support">
+    <div data-aos="fade-left">
+      <p class="eyebrow mb-4">06 — Sales Support</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">Teams trained to convert, upsell, and retain.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">Inbound and outbound sales specialists who understand your funnel and are measured on the numbers that matter to you.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Inbound &amp; outbound coverage</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> CRM-integrated workflows</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Commission-aligned incentives</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section id="lead-generation" class="py-24 bg-white border-b border-[var(--gray-300)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <div data-aos="fade-right">
+      <p class="eyebrow mb-4">07 — Lead Generation</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">Qualified pipeline, built and enriched daily.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">Outbound prospecting, list building, and data enrichment that keeps your sales team focused on closing, not searching.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> ICP-based list building</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Multi-channel outbound cadences</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Lead scoring &amp; handoff</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover" style="border-radius:2px;" data-aos="fade-left" alt="Lead generation">
+  </div>
+</section>
+
+<!-- 8 -->
+<section id="appointment-setting" class="py-24 bg-[var(--gray-100)] border-b border-[var(--gray-300)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover lg:order-1" style="border-radius:2px;" data-aos="fade-right" alt="Appointment setting">
+    <div data-aos="fade-left">
+      <p class="eyebrow mb-4">08 — Appointment Setting</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">Calendars filled with sales-ready meetings.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">Dedicated setters qualify and book meetings straight into your team's calendar, synced in real time.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Calendar &amp; timezone sync</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Automated confirmation &amp; reminders</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> No-show follow-up flows</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section id="data-entry" class="py-24 bg-white border-b border-[var(--gray-300)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <div data-aos="fade-right">
+      <p class="eyebrow mb-4">09 — Data Entry</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">High-accuracy processing, built-in QA.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">From catalog updates to bulk data migration, our teams process high volumes with double-checked accuracy.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> 99.9% accuracy targets</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Dual-entry verification</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Scalable batch processing</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover" style="border-radius:2px;" data-aos="fade-left" alt="Data entry">
+  </div>
+</section>
+
+<!-- 10 -->
+<section id="virtual-assistance" class="py-24 bg-[var(--gray-100)]">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=900&auto=format&fit=crop" class="w-full aspect-[4/3] object-cover lg:order-1" style="border-radius:2px;" data-aos="fade-right" alt="Virtual assistance">
+    <div data-aos="fade-left">
+      <p class="eyebrow mb-4">10 — Virtual Assistance</p>
+      <h2 class="display text-3xl lg:text-4xl mb-5">Dedicated remote support for founders and teams.</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">One-to-one virtual assistants handling scheduling, research, inbox management, and day-to-day admin work.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Dedicated, not pooled, assistants</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Flexible hours across time zones</li>
+        <li class="flex gap-3"><span class="text-[var(--red)]">✓</span> Weekly reporting cadence</li>
+      </ul>
+      <a href="contact.html#booking" class="btn btn-primary">Talk to Us</a>
+    </div>
+  </div>
+</section>
+
+<section class="py-20 bg-[var(--red)] text-center">
+  <div class="container"><h2 class="display text-3xl lg:text-4xl text-white mb-8" data-aos="zoom-in">Not sure which service fits?</h2><a href="contact.html#booking" class="btn btn-dark" data-aos="zoom-in">Book a Free Consultation</a></div>
+</section>
+
+<footer class="bg-[var(--black)] pt-16 pb-8 text-gray-400">
+  <div class="container flex flex-col md:flex-row justify-between items-center border-t border-white/10 pt-8 text-xs">
+    <p>© 2026 CXI Services Inc. All rights reserved.</p>
+    <div class="flex gap-6 mt-4 md:mt-0"><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms of Service</a></div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

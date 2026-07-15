@@ -1,0 +1,171 @@
+/* ============================================
+   CXI SERVICES INC. — DESIGN SYSTEM
+   Palette: Corporate Red #C8102E / Matte Black #111111 / White
+   Display: Space Grotesk · Body: Inter
+   Signature: diagonal "flow" band + live-metric ticker
+   ============================================ */
+
+:root{
+  --red: #C8102E;
+  --red-dark: #93041D;
+  --red-soft: #F4CBD2;
+  --black: #111111;
+  --gray-900: #1B1B1D;
+  --gray-700: #4A4A4E;
+  --gray-300: #D9D9DC;
+  --gray-100: #F5F5F6;
+  --white: #FFFFFF;
+  --ease: cubic-bezier(.16,.8,.24,1);
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:'Inter',system-ui,sans-serif;
+  color:var(--black);
+  background:var(--white);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4,.display{
+  font-family:'Space Grotesk',sans-serif;
+  letter-spacing:-0.02em;
+  font-weight:600;
+  margin:0;
+}
+.eyebrow{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:.72rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--red);
+  font-weight:600;
+  display:flex; align-items:center; gap:.6rem;
+}
+.eyebrow::before{content:'';width:22px;height:2px;background:var(--red);display:inline-block;}
+
+.container{max-width:1280px;margin:0 auto;padding:0 24px;}
+@media(min-width:1024px){.container{padding:0 48px;}}
+
+/* --- Signature diagonal flow band --- */
+.flow-band{
+  position:relative;
+  overflow:hidden;
+}
+.flow-band::after{
+  content:'';
+  position:absolute;
+  left:0; right:0; bottom:0;
+  height:120px;
+  background:linear-gradient(100deg,var(--red) 0%,var(--red-dark) 100%);
+  clip-path:polygon(0 40%, 100% 0%, 100% 100%, 0% 100%);
+  z-index:0;
+}
+
+.btn{
+  display:inline-flex; align-items:center; gap:.6rem;
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:600; font-size:.92rem;
+  padding:.95rem 1.9rem;
+  border-radius:2px;
+  transition:all .35s var(--ease);
+  cursor:pointer; border:1.5px solid transparent;
+  white-space:nowrap;
+}
+.btn-primary{background:var(--red);color:var(--white);}
+.btn-primary:hover{background:var(--red-dark); transform:translateY(-2px); box-shadow:0 12px 24px -8px rgba(200,16,46,.5);}
+.btn-outline{border-color:rgba(255,255,255,.4); color:var(--white);}
+.btn-outline:hover{background:rgba(255,255,255,.1); border-color:#fff;}
+.btn-dark{background:var(--black); color:#fff;}
+.btn-dark:hover{background:var(--red);}
+
+/* Nav */
+.navbar{
+  position:fixed; top:0; left:0; right:0; z-index:100;
+  transition:all .4s var(--ease);
+  background:transparent;
+  padding:22px 0;
+}
+.navbar.scrolled{
+  background:rgba(17,17,17,.92);
+  backdrop-filter:blur(14px);
+  padding:14px 0;
+  box-shadow:0 6px 30px rgba(0,0,0,.25);
+}
+.nav-link{
+  font-size:.88rem; font-weight:500; color:#fff; opacity:.82;
+  position:relative; transition:opacity .3s;
+}
+.nav-link:hover{opacity:1;}
+.nav-link::after{
+  content:''; position:absolute; left:0; bottom:-6px; width:0; height:2px;
+  background:var(--red); transition:width .3s var(--ease);
+}
+.nav-link:hover::after{width:100%;}
+
+/* Cards */
+.card{
+  background:#fff; border:1px solid var(--gray-300);
+  transition:transform .45s var(--ease), box-shadow .45s var(--ease), border-color .45s;
+}
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.18);
+  border-color:transparent;
+}
+
+.glass{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.14);
+  backdrop-filter:blur(16px);
+}
+
+/* Stat counters */
+.stat-num{
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:700;
+  font-size:clamp(2.4rem,5vw,3.6rem);
+  color:var(--white);
+  line-height:1;
+}
+
+/* Section labels / numbering used only for genuine sequences */
+.step-marker{
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:700; font-size:.85rem; color:var(--red);
+  width:36px; height:36px; border:1.5px solid var(--red);
+  border-radius:50%; display:flex; align-items:center; justify-content:center;
+  flex-shrink:0;
+}
+
+/* Marquee logos */
+.marquee{
+  display:flex; gap:64px; animation:scroll 32s linear infinite; width:max-content;
+}
+@keyframes scroll{from{transform:translateX(0);} to{transform:translateX(-50%);}}
+
+/* Reveal-on-scroll fallback (AOS handles most) */
+[data-reveal]{opacity:0; transform:translateY(28px); transition:all .8s var(--ease);}
+[data-reveal].is-visible{opacity:1; transform:translateY(0);}
+
+::selection{background:var(--red); color:#fff;}
+
+/* Footer */
+.footer-link{color:var(--gray-300); font-size:.9rem; transition:color .3s;}
+.footer-link:hover{color:var(--red);}
+
+/* Timeline */
+.timeline-line{
+  position:absolute; left:17px; top:0; bottom:0; width:2px;
+  background:linear-gradient(var(--gray-300),var(--gray-300));
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{width:9px;}
+::-webkit-scrollbar-track{background:var(--gray-100);}
+::-webkit-scrollbar-thumb{background:var(--gray-700); border-radius:6px;}
+
+@media(prefers-reduced-motion: reduce){
+  *{animation-duration:.001ms !important; transition-duration:.001ms !important;}
+}

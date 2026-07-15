@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CXI Services Inc. — The Outsourcing Partner Built For Growth</title>
+<meta name="description" content="CXI Services Inc. delivers enterprise-grade customer experience, back-office, and sales support solutions from the Philippines to growing businesses worldwide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  tailwind.config = { theme: { extend: { colors: { brandred:'#C8102E', brandblack:'#111111' } } } }
+</script>
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="container flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2">
+      <span class="w-9 h-9 bg-[var(--red)] flex items-center justify-center" style="border-radius:2px;">
+        <span class="text-white font-bold text-sm" style="font-family:'Space Grotesk'">CX</span>
+      </span>
+      <span class="text-white font-semibold text-lg tracking-tight" style="font-family:'Space Grotesk'">CXI Services</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-9">
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="contact.html#booking" class="btn btn-outline text-sm !px-5 !py-2.5">Book Consultation</a>
+      <a href="careers.html" class="btn btn-primary text-sm !px-5 !py-2.5">Explore Careers</a>
+    </div>
+    <button id="menuBtn" class="lg:hidden text-white"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h20M3 13h20M3 19h20"/></svg></button>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden bg-[var(--black)] mt-4 py-6">
+    <div class="container flex flex-col gap-5">
+      <a href="about.html" class="nav-link">About</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="contact.html#booking" class="btn btn-primary text-sm w-fit">Book Consultation</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="relative h-screen min-h-[720px] flex items-end overflow-hidden bg-[var(--black)]">
+  <div data-parallax class="absolute inset-0">
+    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1920&auto=format&fit=crop" alt="CXI operations floor" class="w-full h-full object-cover opacity-55">
+    <div class="absolute inset-0 bg-gradient-to-t from-[var(--black)] via-[var(--black)]/70 to-[var(--black)]/30"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-[var(--black)]/80 via-transparent to-transparent"></div>
+  </div>
+
+  <div class="container relative z-10 pb-24 pt-40">
+    <p class="eyebrow text-white mb-6" data-aos="fade-up">Philippine-Based · ISO-Aligned Operations</p>
+    <h1 class="display text-white text-[13vw] leading-[0.95] lg:text-[5.2rem] max-w-4xl" data-aos="fade-up" data-aos-delay="100">
+      The Outsourcing Partner Built For Growth.
+    </h1>
+    <p class="text-gray-300 text-lg max-w-xl mt-8" data-aos="fade-up" data-aos-delay="200">
+      Enterprise-grade customer experience and back-office solutions tailored for growing businesses worldwide — staffed, trained, and managed from our Manila operations hub.
+    </p>
+    <div class="flex flex-wrap gap-4 mt-10" data-aos="fade-up" data-aos-delay="300">
+      <a href="contact.html#booking" class="btn btn-primary">Book Consultation</a>
+      <a href="careers.html" class="btn btn-outline">Explore Careers</a>
+    </div>
+  </div>
+
+  <div class="absolute bottom-8 right-8 hidden md:flex items-center gap-3 text-white/70 text-xs" style="font-family:'Space Grotesk'">
+    <span class="w-2 h-2 rounded-full bg-[var(--red)] animate-pulse"></span> LIVE — 24/7 Operations Across 3 Time Zones
+  </div>
+</section>
+
+<!-- ============ TRUSTED BY ============ -->
+<section class="bg-[var(--gray-100)] py-14 border-b border-[var(--gray-300)]">
+  <div class="container">
+    <p class="text-center text-xs tracking-[.2em] uppercase text-gray-500 mb-8" style="font-family:'Space Grotesk'">Trusted by growing brands across industries</p>
+    <div class="overflow-hidden">
+      <div class="marquee items-center opacity-60">
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">NORTHPEAK</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">Verdant Health</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">Lumen Retail</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">Fintra</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">OrbitSaaS</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">Coastal Logistics</span>
+        <!-- duplicate for seamless loop -->
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">NORTHPEAK</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">Verdant Health</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">Lumen Retail</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">Fintra</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">OrbitSaaS</span>
+        <span class="text-2xl font-bold" style="font-family:'Space Grotesk'">Coastal Logistics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="bg-[var(--black)] py-24 flow-band">
+  <div class="container relative z-10">
+    <div class="grid grid-cols-2 lg:grid-cols-5 gap-10">
+      <div data-aos="fade-up" data-aos-delay="0"><div class="stat-num" data-counter="500" data-suffix="+">0</div><p class="text-gray-400 text-sm mt-2">Employees</p></div>
+      <div data-aos="fade-up" data-aos-delay="100"><div class="stat-num" data-counter="50" data-suffix="+">0</div><p class="text-gray-400 text-sm mt-2">Clients Served</p></div>
+      <div data-aos="fade-up" data-aos-delay="200"><div class="stat-num" data-counter="1" data-suffix="M+">0</div><p class="text-gray-400 text-sm mt-2">Customer Interactions</p></div>
+      <div data-aos="fade-up" data-aos-delay="300"><div class="stat-num" data-counter="98" data-suffix="%">0</div><p class="text-gray-400 text-sm mt-2">Client Satisfaction</p></div>
+      <div data-aos="fade-up" data-aos-delay="400"><div class="stat-num">24/7</div><p class="text-gray-400 text-sm mt-2">Operations</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="py-28 bg-white">
+  <div class="container">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-16">
+      <div data-aos="fade-up">
+        <p class="eyebrow mb-4">What We Do</p>
+        <h2 class="display text-4xl lg:text-5xl max-w-xl">Full-spectrum outsourcing, built around your growth curve.</h2>
+      </div>
+      <a href="services.html" class="btn btn-dark w-fit" data-aos="fade-up">View All Services</a>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Service card template x10 -->
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="0">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M2 11a9 9 0 1118 0M2 11v6a2 2 0 002 2h1v-6H3M22 11v6a2 2 0 01-2 2h-1v-6h2"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Customer Care</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">Omnichannel front-line support that protects your brand voice at every touchpoint.</p>
+        <a href="services.html#customer-care" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="50">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Technical Support</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">Tiered troubleshooting from certified agents who reduce churn, not just tickets.</p>
+        <a href="services.html#technical-support" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h10"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Back Office Support</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">Document processing, reconciliation, and admin ops running quietly behind the scenes.</p>
+        <a href="services.html#back-office" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="0">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M4 4h16v12H6l-2 4V4z"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Email Support</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">SLA-bound inbox management with tone-matched, on-brand written responses.</p>
+        <a href="services.html#email-support" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="50">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Chat Support</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">Real-time live chat and messaging coverage across your website and apps.</p>
+        <a href="services.html#chat-support" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M3 3v18h18M7 15l4-6 4 4 5-8"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Sales Support</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">Inbound and outbound teams trained to convert, upsell, and retain.</p>
+        <a href="services.html#sales-support" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="0">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M11 2a9 9 0 109 9M22 2l-8 8"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Lead Generation</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">Qualified pipeline built through outbound prospecting and data enrichment.</p>
+        <a href="services.html#lead-generation" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="50">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Appointment Setting</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">Calendars filled with sales-ready meetings, synced straight to your team.</p>
+        <a href="services.html#appointment-setting" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M4 4h16v4H4zM4 12h16v8H4z"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Data Entry</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">High-accuracy data processing at scale, with built-in QA checkpoints.</p>
+        <a href="services.html#data-entry" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="150">
+        <div class="w-12 h-12 flex items-center justify-center bg-[var(--red-soft)] mb-6" style="border-radius:2px;"><svg width="22" height="22" stroke="var(--red)" fill="none" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2M12 11a4 4 0 100-8 4 4 0 000 8z"/></svg></div>
+        <h3 class="text-lg font-semibold mb-2">Virtual Assistance</h3>
+        <p class="text-gray-600 text-sm leading-relaxed mb-4">Dedicated remote assistants handling scheduling, research, and admin work.</p>
+        <a href="services.html#virtual-assistance" class="text-[var(--red)] text-sm font-semibold">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE ============ -->
+<section class="py-28 bg-[var(--gray-100)]">
+  <div class="container">
+    <p class="eyebrow mb-4" data-aos="fade-up">Why CXI</p>
+    <h2 class="display text-4xl lg:text-5xl max-w-2xl mb-16" data-aos="fade-up">Six reasons operators pick us and stay.</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-[var(--gray-300)]">
+      <div class="bg-[var(--gray-100)] p-10" data-aos="fade-up"><h3 class="font-semibold text-lg mb-2">Right People</h3><p class="text-gray-600 text-sm">Rigorous hiring and behavioral screening for every seat we fill.</p></div>
+      <div class="bg-[var(--gray-100)] p-10" data-aos="fade-up" data-aos-delay="50"><h3 class="font-semibold text-lg mb-2">Tailored Solutions</h3><p class="text-gray-600 text-sm">Programs built around your workflows, not a rigid template.</p></div>
+      <div class="bg-[var(--gray-100)] p-10" data-aos="fade-up" data-aos-delay="100"><h3 class="font-semibold text-lg mb-2">Cost Efficiency</h3><p class="text-gray-600 text-sm">Enterprise output at Philippine operating costs.</p></div>
+      <div class="bg-[var(--gray-100)] p-10" data-aos="fade-up"><h3 class="font-semibold text-lg mb-2">Client Success Focus</h3><p class="text-gray-600 text-sm">Dedicated account managers measured on your outcomes.</p></div>
+      <div class="bg-[var(--gray-100)] p-10" data-aos="fade-up" data-aos-delay="50"><h3 class="font-semibold text-lg mb-2">Results Driven</h3><p class="text-gray-600 text-sm">KPI dashboards and QA loops built into every engagement.</p></div>
+      <div class="bg-[var(--gray-100)] p-10" data-aos="fade-up" data-aos-delay="100"><h3 class="font-semibold text-lg mb-2">Innovation Mindset</h3><p class="text-gray-600 text-sm">AI-assisted QA and workforce tooling that keeps teams sharp.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES ============ -->
+<section class="py-28 bg-white">
+  <div class="container">
+    <p class="eyebrow mb-4" data-aos="fade-up">Industries Served</p>
+    <h2 class="display text-4xl lg:text-5xl max-w-2xl mb-14" data-aos="fade-up">Sector-specific playbooks, not generic scripts.</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="border border-[var(--gray-300)] p-6 hover:border-[var(--red)] transition" data-aos="fade-up">Healthcare</div>
+      <div class="border border-[var(--gray-300)] p-6 hover:border-[var(--red)] transition" data-aos="fade-up" data-aos-delay="30">E-commerce</div>
+      <div class="border border-[var(--gray-300)] p-6 hover:border-[var(--red)] transition" data-aos="fade-up" data-aos-delay="60">SaaS</div>
+      <div class="border border-[var(--gray-300)] p-6 hover:border-[var(--red)] transition" data-aos="fade-up" data-aos-delay="90">Finance</div>
+      <div class="border border-[var(--gray-300)] p-6 hover:border-[var(--red)] transition" data-aos="fade-up">Telecommunications</div>
+      <div class="border border-[var(--gray-300)] p-6 hover:border-[var(--red)] transition" data-aos="fade-up" data-aos-delay="30">Retail</div>
+      <div class="border border-[var(--gray-300)] p-6 hover:border-[var(--red)] transition" data-aos="fade-up" data-aos-delay="60">Real Estate</div>
+      <div class="border border-[var(--gray-300)] p-6 hover:border-[var(--red)] transition" data-aos="fade-up" data-aos-delay="90">Logistics</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GLOBAL DELIVERY ============ -->
+<section class="py-28 bg-[var(--black)] text-white">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <div data-aos="fade-right">
+      <p class="eyebrow mb-4">Global Delivery Model</p>
+      <h2 class="display text-4xl lg:text-5xl mb-6">One HQ in Manila. Coverage across every time zone that matters to you.</h2>
+      <p class="text-gray-400 mb-8 leading-relaxed">Our operations floor runs 24/7 out of the Philippines, with delivery pods aligned to North America, EMEA, and APAC business hours.</p>
+      <div class="grid grid-cols-3 gap-6">
+        <div><div class="stat-num text-3xl">3</div><p class="text-gray-400 text-xs mt-1">Delivery Pods</p></div>
+        <div><div class="stat-num text-3xl">15+</div><p class="text-gray-400 text-xs mt-1">Countries Served</p></div>
+        <div><div class="stat-num text-3xl">24/7</div><p class="text-gray-400 text-xs mt-1">Coverage</p></div>
+      </div>
+    </div>
+    <div class="relative aspect-square" data-aos="fade-left">
+      <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=900&auto=format&fit=crop" alt="World map coverage" class="w-full h-full object-cover opacity-70" style="border-radius:2px;">
+      <div class="absolute top-1/2 left-1/3 w-3 h-3 bg-[var(--red)] rounded-full animate-ping"></div>
+      <div class="absolute top-1/3 left-2/3 w-3 h-3 bg-[var(--red)] rounded-full animate-ping"></div>
+      <div class="absolute bottom-8 left-8 glass p-4" style="border-radius:2px;">
+        <p class="text-xs text-gray-300">Philippines HQ</p>
+        <p class="font-semibold" style="font-family:'Space Grotesk'">Manila Operations Center</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="py-28 bg-[var(--gray-100)]">
+  <div class="container">
+    <p class="eyebrow mb-4" data-aos="fade-up">Client Voices</p>
+    <h2 class="display text-4xl lg:text-5xl max-w-2xl mb-14" data-aos="fade-up">Trusted to run the operations that matter.</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card p-8" data-aos="fade-up">
+        <div class="flex gap-1 text-[var(--red)] mb-4">★★★★★</div>
+        <p class="text-gray-700 mb-6 leading-relaxed">CXI's team became an extension of our own — response times dropped and CSAT climbed within the first quarter.</p>
+        <p class="font-semibold text-sm">Head of CX, Verdant Health</p>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="80">
+        <div class="flex gap-1 text-[var(--red)] mb-4">★★★★★</div>
+        <p class="text-gray-700 mb-6 leading-relaxed">Onboarding was fast, reporting is transparent, and the account team actually understands our business.</p>
+        <p class="font-semibold text-sm">COO, OrbitSaaS</p>
+      </div>
+      <div class="card p-8" data-aos="fade-up" data-aos-delay="160">
+        <div class="flex gap-1 text-[var(--red)] mb-4">★★★★★</div>
+        <p class="text-gray-700 mb-6 leading-relaxed">We scaled from 10 to 80 agents with CXI without a single dip in quality scores.</p>
+        <p class="font-semibold text-sm">VP Operations, Lumen Retail</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAREERS PREVIEW ============ -->
+<section class="py-28 bg-white">
+  <div class="container">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+      <div data-aos="fade-up">
+        <p class="eyebrow mb-4">Join The Floor</p>
+        <h2 class="display text-4xl lg:text-5xl max-w-xl">Careers built on real growth paths.</h2>
+      </div>
+      <a href="careers.html" class="btn btn-dark w-fit" data-aos="fade-up">View All Openings</a>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <a href="careers.html" class="card p-7 block" data-aos="fade-up">
+        <p class="text-xs text-[var(--red)] font-semibold mb-2" style="font-family:'Space Grotesk'">OPERATIONS</p>
+        <h3 class="font-semibold mb-1">Customer Service Representative</h3>
+        <p class="text-gray-500 text-sm">Manila, PH · Full-time</p>
+      </a>
+      <a href="careers.html" class="card p-7 block" data-aos="fade-up" data-aos-delay="60">
+        <p class="text-xs text-[var(--red)] font-semibold mb-2" style="font-family:'Space Grotesk'">LEADERSHIP</p>
+        <h3 class="font-semibold mb-1">Team Leader</h3>
+        <p class="text-gray-500 text-sm">Manila, PH · Full-time</p>
+      </a>
+      <a href="careers.html" class="card p-7 block" data-aos="fade-up" data-aos-delay="120">
+        <p class="text-xs text-[var(--red)] font-semibold mb-2" style="font-family:'Space Grotesk'">ANALYTICS</p>
+        <h3 class="font-semibold mb-1">Workforce Analyst</h3>
+        <p class="text-gray-500 text-sm">Manila, PH · Full-time</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWS / BLOG ============ -->
+<section class="py-28 bg-[var(--gray-100)]">
+  <div class="container">
+    <p class="eyebrow mb-4" data-aos="fade-up">Latest News</p>
+    <h2 class="display text-4xl lg:text-5xl max-w-xl mb-14" data-aos="fade-up">Notes from the operations floor.</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <article class="card overflow-hidden" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=700&auto=format&fit=crop" class="w-full h-44 object-cover" alt="Article">
+        <div class="p-6"><p class="text-xs text-gray-500 mb-2">Jul 08, 2026</p><h3 class="font-semibold mb-2">Building CX Teams That Scale With You</h3><a href="#" class="text-[var(--red)] text-sm font-semibold">Read article →</a></div>
+      </article>
+      <article class="card overflow-hidden" data-aos="fade-up" data-aos-delay="80">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=700&auto=format&fit=crop" class="w-full h-44 object-cover" alt="Article">
+        <div class="p-6"><p class="text-xs text-gray-500 mb-2">Jun 24, 2026</p><h3 class="font-semibold mb-2">Inside Our QA Framework</h3><a href="#" class="text-[var(--red)] text-sm font-semibold">Read article →</a></div>
+      </article>
+      <article class="card overflow-hidden" data-aos="fade-up" data-aos-delay="160">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=700&auto=format&fit=crop" class="w-full h-44 object-cover" alt="Article">
+        <div class="p-6"><p class="text-xs text-gray-500 mb-2">Jun 02, 2026</p><h3 class="font-semibold mb-2">Hiring 300 Agents in 90 Days</h3><a href="#" class="text-[var(--red)] text-sm font-semibold">Read article →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="py-24 bg-[var(--red)] text-center">
+  <div class="container">
+    <h2 class="display text-3xl lg:text-5xl text-white mb-8" data-aos="zoom-in">Ready to scale your operations?</h2>
+    <a href="contact.html#booking" class="btn btn-dark" data-aos="zoom-in">Book Discovery Call</a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-[var(--black)] pt-20 pb-8 text-gray-400">
+  <div class="container grid md:grid-cols-5 gap-10 mb-16">
+    <div class="md:col-span-2">
+      <span class="text-white font-semibold text-lg" style="font-family:'Space Grotesk'">CXI Services Inc.</span>
+      <p class="text-sm mt-4 max-w-xs leading-relaxed">Enterprise outsourcing solutions delivered from Manila, Philippines to clients worldwide.</p>
+    </div>
+    <div><h4 class="text-white font-semibold text-sm mb-4">Company</h4>
+      <ul class="space-y-2 text-sm"><li><a href="about.html" class="footer-link">About Us</a></li><li><a href="services.html" class="footer-link">Services</a></li><li><a href="careers.html" class="footer-link">Careers</a></li></ul>
+    </div>
+    <div><h4 class="text-white font-semibold text-sm mb-4">Resources</h4>
+      <ul class="space-y-2 text-sm"><li><a href="#" class="footer-link">Blog</a></li><li><a href="#" class="footer-link">Case Studies</a></li><li><a href="#" class="footer-link">Knowledge Base</a></li></ul>
+    </div>
+    <div><h4 class="text-white font-semibold text-sm mb-4">Contact</h4>
+      <ul class="space-y-2 text-sm"><li>Manila, Philippines</li><li>hello@cxiservices.ph</li><li>+63 2 8000 0000</li></ul>
+    </div>
+  </div>
+  <div class="container flex flex-col md:flex-row justify-between items-center border-t border-white/10 pt-8 text-xs">
+    <p>© 2026 CXI Services Inc. All rights reserved.</p>
+    <div class="flex gap-6 mt-4 md:mt-0"><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms of Service</a></div>
+  </div>
+</footer>
+
+<script>gsap.registerPlugin(ScrollTrigger);</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — CXI Services Inc.</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="navbar scrolled">
+  <div class="container flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2">
+      <span class="w-9 h-9 bg-[var(--red)] flex items-center justify-center" style="border-radius:2px;"><span class="text-white font-bold text-sm" style="font-family:'Space Grotesk'">CX</span></span>
+      <span class="text-white font-semibold text-lg" style="font-family:'Space Grotesk'">CXI Services</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-9">
+      <a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a>
+      <a href="careers.html" class="nav-link">Careers</a><a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="#booking" class="hidden lg:inline-flex btn btn-primary text-sm !px-5 !py-2.5">Book Consultation</a>
+    <button id="menuBtn" class="lg:hidden text-white"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h20M3 13h20M3 19h20"/></svg></button>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden bg-[var(--black)] mt-4 py-6">
+    <div class="container flex flex-col gap-5">
+      <a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a>
+      <a href="careers.html" class="nav-link">Careers</a><a href="contact.html" class="nav-link">Contact</a>
+    </div>
+  </div>
+</header>
+
+<section class="pt-44 pb-20 bg-[var(--black)] text-white">
+  <div class="container">
+    <p class="eyebrow mb-4" data-aos="fade-up">Get In Touch</p>
+    <h1 class="display text-4xl lg:text-6xl max-w-3xl" data-aos="fade-up" data-aos-delay="100">Let's talk about scaling your operations.</h1>
+  </div>
+</section>
+
+<!-- Contact form + directory -->
+<section class="py-24 bg-white">
+  <div class="container grid lg:grid-cols-2 gap-16">
+    <form id="contactForm" data-aos="fade-right" class="card p-8 space-y-5">
+      <h2 class="font-semibold text-xl mb-2" style="font-family:'Space Grotesk'">Send us a message</h2>
+      <div><label class="text-sm font-medium block mb-2">Full Name</label><input required type="text" class="w-full border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;"></div>
+      <div><label class="text-sm font-medium block mb-2">Company Email</label><input required type="email" class="w-full border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;"></div>
+      <div><label class="text-sm font-medium block mb-2">Company Name</label><input type="text" class="w-full border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;"></div>
+      <div><label class="text-sm font-medium block mb-2">Message</label><textarea rows="4" class="w-full border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;"></textarea></div>
+      <button type="submit" class="btn btn-primary w-full justify-center">Send Message</button>
+      <p id="formSuccess" class="hidden text-sm text-green-700 bg-green-50 border border-green-200 p-3 mt-2" style="border-radius:2px;">Thanks — your message has been sent. Our team will respond within one business day.</p>
+    </form>
+
+    <div data-aos="fade-left" class="space-y-8">
+      <div class="aspect-video w-full overflow-hidden" style="border-radius:2px;">
+        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=900&auto=format&fit=crop" class="w-full h-full object-cover" alt="Map of Manila HQ location">
+      </div>
+      <div>
+        <h3 class="font-semibold mb-4" style="font-family:'Space Grotesk'">Department Directory</h3>
+        <div class="divide-y divide-[var(--gray-300)] border border-[var(--gray-300)]">
+          <div class="flex justify-between p-4 text-sm"><span>Sales &amp; New Business</span><span class="text-gray-500">sales@cxiservices.ph</span></div>
+          <div class="flex justify-between p-4 text-sm"><span>Client Support</span><span class="text-gray-500">support@cxiservices.ph</span></div>
+          <div class="flex justify-between p-4 text-sm"><span>Careers / HR</span><span class="text-gray-500">careers@cxiservices.ph</span></div>
+          <div class="flex justify-between p-4 text-sm"><span>Media Inquiries</span><span class="text-gray-500">press@cxiservices.ph</span></div>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-6 text-sm">
+        <div><p class="font-semibold mb-1">Office Hours</p><p class="text-gray-600">Mon–Fri, 8AM–6PM PHT</p></div>
+        <div><p class="font-semibold mb-1">Emergency Contact</p><p class="text-gray-600">+63 2 8000 0001 (24/7)</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Booking widget -->
+<section id="booking" class="py-28 bg-[var(--gray-100)]">
+  <div class="container max-w-3xl">
+    <p class="eyebrow mb-4" data-aos="fade-up">Book a Consultation</p>
+    <h2 class="display text-3xl lg:text-4xl mb-4" data-aos="fade-up">Schedule your discovery call.</h2>
+    <p class="text-gray-600 mb-10" data-aos="fade-up">A confirmed booking automatically generates a Google Meet link, sends your invitation, and reminds you before the call.</p>
+
+    <div class="card p-8" data-aos="fade-up">
+      <!-- step dots -->
+      <div class="flex items-center gap-2 mb-10">
+        <div data-step-dot="1" class="w-8 h-8 rounded-full bg-[var(--red)] text-white text-xs flex items-center justify-center" style="font-family:'Space Grotesk'">1</div>
+        <div class="flex-1 h-0.5 bg-[var(--gray-300)]"></div>
+        <div data-step-dot="2" class="w-8 h-8 rounded-full bg-gray-300 text-white text-xs flex items-center justify-center" style="font-family:'Space Grotesk'">2</div>
+        <div class="flex-1 h-0.5 bg-[var(--gray-300)]"></div>
+        <div data-step-dot="3" class="w-8 h-8 rounded-full bg-gray-300 text-white text-xs flex items-center justify-center" style="font-family:'Space Grotesk'">3</div>
+      </div>
+
+      <div data-booking-step="1">
+        <h3 class="font-semibold mb-4" style="font-family:'Space Grotesk'">Step 1 — Choose a time zone &amp; date</h3>
+        <div class="grid md:grid-cols-2 gap-4 mb-6">
+          <select class="border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;">
+            <option>Philippine Time (GMT+8)</option><option>Eastern Time (GMT-4)</option><option>Central European (GMT+2)</option>
+          </select>
+          <input type="date" class="border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;">
+        </div>
+        <button data-booking-next class="btn btn-primary">Next: Pick a Slot</button>
+      </div>
+
+      <div data-booking-step="2" class="hidden">
+        <h3 class="font-semibold mb-4" style="font-family:'Space Grotesk'">Step 2 — Available slots</h3>
+        <div class="grid grid-cols-3 gap-3 mb-6">
+          <button type="button" class="border border-[var(--gray-300)] py-3 text-sm hover:border-[var(--red)]">10:00 AM</button>
+          <button type="button" class="border border-[var(--red)] bg-[var(--red-soft)] py-3 text-sm font-semibold">1:00 PM</button>
+          <button type="button" class="border border-[var(--gray-300)] py-3 text-sm hover:border-[var(--red)]">3:30 PM</button>
+        </div>
+        <button data-booking-next class="btn btn-primary">Next: Confirm Details</button>
+      </div>
+
+      <div data-booking-step="3" class="hidden">
+        <h3 class="font-semibold mb-4" style="font-family:'Space Grotesk'">Step 3 — Confirm your details</h3>
+        <div class="grid md:grid-cols-2 gap-4 mb-6">
+          <input type="text" placeholder="Full Name" class="border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;">
+          <input type="email" placeholder="Work Email" class="border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;">
+        </div>
+        <div class="glass p-5 mb-6" style="background:var(--gray-100); border-color:var(--gray-300);">
+          <p class="text-sm text-gray-600 mb-1">Booking flow:</p>
+          <p class="text-sm font-medium">Booking → Approval → Google Meet Created → Email Notification → Reminder Email</p>
+        </div>
+        <button type="button" class="btn btn-primary">Confirm Booking</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Client Portal preview -->
+<section class="py-28 bg-[var(--black)] text-white">
+  <div class="container grid lg:grid-cols-2 gap-16 items-center">
+    <div data-aos="fade-right">
+      <p class="eyebrow mb-4">Client Portal</p>
+      <h2 class="display text-3xl lg:text-4xl mb-6">Full visibility into your account, anytime.</h2>
+      <p class="text-gray-400 leading-relaxed mb-8">Existing clients can log in to monitor KPIs, download reports, and message their account manager directly.</p>
+      <a href="#" class="btn btn-outline">Go to Client Portal</a>
+    </div>
+    <div class="glass p-6" data-aos="fade-left">
+      <div class="flex justify-between items-center mb-6"><p class="font-semibold" style="font-family:'Space Grotesk'">Account Overview</p><span class="text-xs text-gray-400">Verdant Health</span></div>
+      <div class="grid grid-cols-3 gap-4 mb-6">
+        <div><p class="text-2xl font-bold" style="font-family:'Space Grotesk'">96%</p><p class="text-xs text-gray-400">CSAT</p></div>
+        <div><p class="text-2xl font-bold" style="font-family:'Space Grotesk'">4.2m</p><p class="text-xs text-gray-400">Avg Handle Time</p></div>
+        <div><p class="text-2xl font-bold" style="font-family:'Space Grotesk'">28</p><p class="text-xs text-gray-400">Active Agents</p></div>
+      </div>
+      <div class="text-sm text-gray-300 space-y-2">
+        <div class="flex justify-between border-t border-white/10 pt-2"><span>Monthly QA Report</span><span class="text-[var(--red)]">Download</span></div>
+        <div class="flex justify-between border-t border-white/10 pt-2"><span>Account Manager</span><span class="text-gray-400">Josh Villanueva</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-28 bg-white">
+  <div class="container max-w-3xl">
+    <p class="eyebrow mb-4" data-aos="fade-up">FAQ</p>
+    <h2 class="display text-3xl lg:text-4xl mb-12" data-aos="fade-up">Common questions.</h2>
+    <div class="space-y-3">
+      <div class="border border-[var(--gray-300)]" data-aos="fade-up">
+        <button data-faq-trigger aria-expanded="false" class="w-full flex justify-between items-center p-5 text-left font-medium">How fast can we launch a program? <span class="faq-icon transition-transform">+</span></button>
+        <div class="overflow-hidden transition-all duration-300" style="max-height:0"><p class="px-5 pb-5 text-gray-600 text-sm">Most programs launch within 3–4 weeks of contract signing, including hiring and training.</p></div>
+      </div>
+      <div class="border border-[var(--gray-300)]" data-aos="fade-up" data-aos-delay="40">
+        <button data-faq-trigger aria-expanded="false" class="w-full flex justify-between items-center p-5 text-left font-medium">What's the minimum team size? <span class="faq-icon transition-transform">+</span></button>
+        <div class="overflow-hidden transition-all duration-300" style="max-height:0"><p class="px-5 pb-5 text-gray-600 text-sm">We work with teams starting at 5 seats, scaling to hundreds as your needs grow.</p></div>
+      </div>
+      <div class="border border-[var(--gray-300)]" data-aos="fade-up" data-aos-delay="80">
+        <button data-faq-trigger aria-expanded="false" class="w-full flex justify-between items-center p-5 text-left font-medium">Do you offer month-to-month contracts? <span class="faq-icon transition-transform">+</span></button>
+        <div class="overflow-hidden transition-all duration-300" style="max-height:0"><p class="px-5 pb-5 text-gray-600 text-sm">Yes — flexible terms are available alongside standard annual agreements.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-[var(--black)] pt-16 pb-8 text-gray-400">
+  <div class="container flex flex-col md:flex-row justify-between items-center border-t border-white/10 pt-8 text-xs">
+    <p>© 2026 CXI Services Inc. All rights reserved.</p>
+    <div class="flex gap-6 mt-4 md:mt-0"><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms of Service</a></div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

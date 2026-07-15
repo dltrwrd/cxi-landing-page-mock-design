@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Careers — CXI Services Inc.</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="navbar scrolled">
+  <div class="container flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2">
+      <span class="w-9 h-9 bg-[var(--red)] flex items-center justify-center" style="border-radius:2px;"><span class="text-white font-bold text-sm" style="font-family:'Space Grotesk'">CX</span></span>
+      <span class="text-white font-semibold text-lg" style="font-family:'Space Grotesk'">CXI Services</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-9">
+      <a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a>
+      <a href="careers.html" class="nav-link">Careers</a><a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <a href="contact.html#booking" class="hidden lg:inline-flex btn btn-primary text-sm !px-5 !py-2.5">Book Consultation</a>
+    <button id="menuBtn" class="lg:hidden text-white"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h20M3 13h20M3 19h20"/></svg></button>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden bg-[var(--black)] mt-4 py-6">
+    <div class="container flex flex-col gap-5">
+      <a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a>
+      <a href="careers.html" class="nav-link">Careers</a><a href="contact.html" class="nav-link">Contact</a>
+    </div>
+  </div>
+</header>
+
+<section class="pt-44 pb-20 bg-[var(--black)] text-white">
+  <div class="container">
+    <p class="eyebrow mb-4" data-aos="fade-up">Careers</p>
+    <h1 class="display text-4xl lg:text-6xl max-w-3xl" data-aos="fade-up" data-aos-delay="100">Build your career on the floor that built us.</h1>
+  </div>
+</section>
+
+<!-- Announcements strip -->
+<section class="bg-[var(--red)] py-3 overflow-hidden">
+  <div class="marquee text-white text-sm font-medium" style="font-family:'Space Grotesk'">
+    <span>📢 Hiring Event — Manila HQ, July 22</span><span>🎉 500th Employee Milestone Celebration</span><span>🕐 Systems Maintenance: July 18, 12AM–4AM</span><span>📅 Independence Day Holiday Schedule Posted</span>
+    <span>📢 Hiring Event — Manila HQ, July 22</span><span>🎉 500th Employee Milestone Celebration</span><span>🕐 Systems Maintenance: July 18, 12AM–4AM</span><span>📅 Independence Day Holiday Schedule Posted</span>
+  </div>
+</section>
+
+<!-- Job search / filters -->
+<section class="py-16 bg-white border-b border-[var(--gray-300)]">
+  <div class="container">
+    <p class="eyebrow mb-4" data-aos="fade-up">Open Positions</p>
+    <h2 class="display text-3xl lg:text-4xl mb-10" data-aos="fade-up">12 roles open across 5 departments.</h2>
+    <div class="grid md:grid-cols-4 gap-4 mb-12">
+      <input id="jobSearch" type="text" placeholder="Search job title..." class="border border-[var(--gray-300)] px-4 py-3 text-sm md:col-span-2" style="border-radius:2px;">
+      <select id="deptFilter" class="border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;">
+        <option value="all">All Departments</option>
+        <option value="operations">Operations</option>
+        <option value="leadership">Leadership</option>
+        <option value="analytics">Analytics</option>
+        <option value="quality">Quality Assurance</option>
+        <option value="recruitment">Recruitment</option>
+      </select>
+      <select id="locFilter" class="border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;">
+        <option value="all">All Locations</option>
+        <option value="manila">Manila, PH</option>
+        <option value="cebu">Cebu, PH</option>
+        <option value="remote">Remote</option>
+      </select>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-5">
+      <div data-job-card data-title="Customer Service Representative" data-dept="operations" data-loc="manila" class="card p-7 flex justify-between items-start" data-aos="fade-up">
+        <div><p class="text-xs text-[var(--red)] font-semibold mb-2" style="font-family:'Space Grotesk'">OPERATIONS · MANILA, PH</p><h3 class="font-semibold text-lg mb-1">Customer Service Representative</h3><p class="text-gray-500 text-sm">Full-time · Entry Level</p></div>
+        <a href="#apply" class="btn btn-dark text-sm !py-2 !px-4 whitespace-nowrap">Apply</a>
+      </div>
+      <div data-job-card data-title="Team Leader" data-dept="leadership" data-loc="manila" class="card p-7 flex justify-between items-start" data-aos="fade-up" data-aos-delay="40">
+        <div><p class="text-xs text-[var(--red)] font-semibold mb-2" style="font-family:'Space Grotesk'">LEADERSHIP · MANILA, PH</p><h3 class="font-semibold text-lg mb-1">Team Leader</h3><p class="text-gray-500 text-sm">Full-time · Mid Level</p></div>
+        <a href="#apply" class="btn btn-dark text-sm !py-2 !px-4 whitespace-nowrap">Apply</a>
+      </div>
+      <div data-job-card data-title="Workforce Analyst" data-dept="analytics" data-loc="manila" class="card p-7 flex justify-between items-start" data-aos="fade-up" data-aos-delay="80">
+        <div><p class="text-xs text-[var(--red)] font-semibold mb-2" style="font-family:'Space Grotesk'">ANALYTICS · MANILA, PH</p><h3 class="font-semibold text-lg mb-1">Workforce Analyst</h3><p class="text-gray-500 text-sm">Full-time · Mid Level</p></div>
+        <a href="#apply" class="btn btn-dark text-sm !py-2 !px-4 whitespace-nowrap">Apply</a>
+      </div>
+      <div data-job-card data-title="QA Specialist" data-dept="quality" data-loc="cebu" class="card p-7 flex justify-between items-start" data-aos="fade-up" data-aos-delay="120">
+        <div><p class="text-xs text-[var(--red)] font-semibold mb-2" style="font-family:'Space Grotesk'">QUALITY ASSURANCE · CEBU, PH</p><h3 class="font-semibold text-lg mb-1">QA Specialist</h3><p class="text-gray-500 text-sm">Full-time · Mid Level</p></div>
+        <a href="#apply" class="btn btn-dark text-sm !py-2 !px-4 whitespace-nowrap">Apply</a>
+      </div>
+      <div data-job-card data-title="Recruiter" data-dept="recruitment" data-loc="remote" class="card p-7 flex justify-between items-start" data-aos="fade-up">
+        <div><p class="text-xs text-[var(--red)] font-semibold mb-2" style="font-family:'Space Grotesk'">RECRUITMENT · REMOTE</p><h3 class="font-semibold text-lg mb-1">Recruiter</h3><p class="text-gray-500 text-sm">Full-time · Mid Level</p></div>
+        <a href="#apply" class="btn btn-dark text-sm !py-2 !px-4 whitespace-nowrap">Apply</a>
+      </div>
+      <div data-job-card data-title="Operations Manager" data-dept="operations" data-loc="manila" class="card p-7 flex justify-between items-start" data-aos="fade-up" data-aos-delay="40">
+        <div><p class="text-xs text-[var(--red)] font-semibold mb-2" style="font-family:'Space Grotesk'">OPERATIONS · MANILA, PH</p><h3 class="font-semibold text-lg mb-1">Operations Manager</h3><p class="text-gray-500 text-sm">Full-time · Senior Level</p></div>
+        <a href="#apply" class="btn btn-dark text-sm !py-2 !px-4 whitespace-nowrap">Apply</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Application pipeline -->
+<section class="py-24 bg-[var(--gray-100)]">
+  <div class="container">
+    <p class="eyebrow mb-4" data-aos="fade-up">How Hiring Works</p>
+    <h2 class="display text-3xl lg:text-4xl mb-14 max-w-xl" data-aos="fade-up">Six clear stages, full visibility the whole way.</h2>
+    <div class="grid md:grid-cols-6 gap-4">
+      <div class="text-center" data-aos="fade-up"><div class="step-marker mx-auto mb-3">1</div><p class="text-sm font-semibold">Applied</p></div>
+      <div class="text-center" data-aos="fade-up" data-aos-delay="40"><div class="step-marker mx-auto mb-3">2</div><p class="text-sm font-semibold">Screening</p></div>
+      <div class="text-center" data-aos="fade-up" data-aos-delay="80"><div class="step-marker mx-auto mb-3">3</div><p class="text-sm font-semibold">Interview</p></div>
+      <div class="text-center" data-aos="fade-up" data-aos-delay="120"><div class="step-marker mx-auto mb-3">4</div><p class="text-sm font-semibold">Final Interview</p></div>
+      <div class="text-center" data-aos="fade-up" data-aos-delay="160"><div class="step-marker mx-auto mb-3">5</div><p class="text-sm font-semibold">Job Offer</p></div>
+      <div class="text-center" data-aos="fade-up" data-aos-delay="200"><div class="step-marker mx-auto mb-3">6</div><p class="text-sm font-semibold">Hired</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Application form -->
+<section id="apply" class="py-24 bg-white">
+  <div class="container grid lg:grid-cols-2 gap-16">
+    <div data-aos="fade-right">
+      <p class="eyebrow mb-4">Apply Online</p>
+      <h2 class="display text-3xl lg:text-4xl mb-6">Ready to join the floor?</h2>
+      <p class="text-gray-600 leading-relaxed mb-8">Submit your resume below. You'll get a confirmation email immediately and can track your application status from your applicant dashboard.</p>
+      <div class="glass p-6" style="background:var(--gray-100); border-color:var(--gray-300);">
+        <p class="font-semibold mb-3" style="font-family:'Space Grotesk'">Applicant Dashboard Preview</p>
+        <div class="flex items-center justify-between text-sm py-2 border-b border-[var(--gray-300)]"><span>Customer Service Representative</span><span class="text-[var(--red)] font-semibold">Interview Scheduled</span></div>
+        <div class="flex items-center justify-between text-sm py-2"><span>Interview date</span><span class="text-gray-500">Jul 21, 2026 · 2:00 PM</span></div>
+      </div>
+    </div>
+    <form data-aos="fade-left" class="card p-8 space-y-5">
+      <div><label class="text-sm font-medium block mb-2">Full Name</label><input type="text" class="w-full border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;"></div>
+      <div><label class="text-sm font-medium block mb-2">Email Address</label><input type="email" class="w-full border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;"></div>
+      <div><label class="text-sm font-medium block mb-2">Position Applying For</label>
+        <select class="w-full border border-[var(--gray-300)] px-4 py-3 text-sm" style="border-radius:2px;">
+          <option>Customer Service Representative</option><option>Team Leader</option><option>Workforce Analyst</option><option>QA Specialist</option><option>Recruiter</option><option>Operations Manager</option>
+        </select>
+      </div>
+      <div><label class="text-sm font-medium block mb-2">Upload Resume</label><input type="file" class="w-full border border-dashed border-[var(--gray-300)] px-4 py-6 text-sm text-gray-500" style="border-radius:2px;"></div>
+      <button type="submit" class="btn btn-primary w-full justify-center">Submit Application</button>
+    </form>
+  </div>
+</section>
+
+<section class="py-20 bg-[var(--red)] text-center">
+  <div class="container"><h2 class="display text-3xl lg:text-4xl text-white mb-8" data-aos="zoom-in">Don't see the right role yet?</h2><a href="contact.html" class="btn btn-dark" data-aos="zoom-in">Send Us Your Resume</a></div>
+</section>
+
+<footer class="bg-[var(--black)] pt-16 pb-8 text-gray-400">
+  <div class="container flex flex-col md:flex-row justify-between items-center border-t border-white/10 pt-8 text-xs">
+    <p>© 2026 CXI Services Inc. All rights reserved.</p>
+    <div class="flex gap-6 mt-4 md:mt-0"><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms of Service</a></div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
